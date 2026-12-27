@@ -17,7 +17,7 @@ None implemented. Concepts explored at design level: telehealth, FHIR and EHR (E
 ## Technical evidence
 - [SOLUTION_DESIGN.md](SOLUTION_DESIGN.md): product lines and conceptual diagram
 - [REQUIREMENTS.md](REQUIREMENTS.md): needs and proposed requirements
-- [Executive presentation (13 slides, Canva)](https://canva.link/canimbarkehealth)
+- [Executive presentation, anonymized copy (PDF, 13 slides)](canimbarke-health-executive-presentation.pdf): guest story generalized; contact details and personal photos removed
 
 ## Limitations and lessons learned
 - Market size, savings and return figures in the presentation are **unvalidated projections**. Most of the forecast total rests on one assumption about recovered guest retention.
