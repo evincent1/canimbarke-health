@@ -28,3 +28,7 @@ None implemented. Concepts explored at design level: telehealth, FHIR and EHR (E
 ---
 Maintained by Eryka Vincent, MSHI, PMP®. Private repository: restricted-access technical evidence.
 This documentation was organized with AI assistance (Claude) in December 2026 from existing project materials.
+
+## Presentation files
+
+[PowerPoint](presentations/canimbarke-health-executive-presentation.pptx) | [PDF](presentations/canimbarke-health-executive-presentation.pdf) | [Folder](presentations/)
