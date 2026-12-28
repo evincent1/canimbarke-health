@@ -1,5 +1,9 @@
 # Canimbarke Health
 
+| Type | Status | Data | Public release |
+|---|---|---|---|
+| Internship concept | Concept only, nothing built | Unvalidated projections | **Excluded**, keep private |
+
 **Concept and design only. Nothing here is built, deployed or validated.**
 
 ## Overview and objectives
